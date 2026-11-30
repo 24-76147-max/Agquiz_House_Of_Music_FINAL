@@ -1,0 +1,56 @@
+.rs { padding: 32px 40px; width: 100%; box-sizing: border-box; }
+.rs h1 { font-size: 1.75rem; font-weight: 800; color: #1c2456; margin: 0; letter-spacing: -.02em; }
+.rs__breadcrumb { font-size: .8rem; color: #9a9aaa; margin-bottom: 20px; }
+.rs__bell { background: none; border: none; cursor: pointer; color: #1c2456; }
+.rs__alert { background: #fee2e2; color: #991b1b; border-radius: 8px; padding: 10px 14px; font-size: .85rem; margin-bottom: 14px; }
+.rs__muted { color: #9a9aaa; font-size: .85rem; padding: 8px 0; }
+
+.rs__banner { background: #fffbe6; border: 1.5px solid #f5c842; border-radius: 12px; padding: 14px 18px; display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.rs__bannericon { font-size: 1.3rem; }
+.rs__banner b { display: block; font-size: .9rem; color: #1c2456; }
+.rs__bannermeta { font-size: .78rem; color: #7a7a8c; margin-top: 2px; }
+.rs__pendingbadge { margin-left: auto; white-space: nowrap; background: #fff; border: 1.5px solid #f5c842; color: #6b5000; border-radius: 20px; padding: 4px 12px; font-size: .75rem; font-weight: 700; }
+
+.rs__card { background: #fff; border-radius: 12px; padding: 18px 22px; margin-bottom: 14px; }
+.rs__cardhead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.rs__cardhead b { font-size: .95rem; color: #1c2456; }
+.rs__month { color: #59617e; font-size: .82rem; font-weight: 700; }
+.rs__stillbooked { font-size: .75rem; color: #9a9aaa; }
+.rs__cardgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.rs__cardgrid div { display: flex; flex-direction: column; }
+.rs__cardgrid span { font-size: .72rem; color: #9a9aaa; }
+.rs__cardgrid b { font-size: .88rem; color: #1c2456; font-weight: 600; }
+
+.rs__held { display: flex; align-items: center; gap: 12px; background: #fffbe6; border: 1.5px solid #f5c842; border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+.rs__heldicon { font-size: 1.1rem; }
+.rs__held b { display: block; font-size: .9rem; color: #1c2456; }
+.rs__held div { font-size: .8rem; color: #7a7a8c; }
+.rs__heldbadge { margin-left: auto; background: #fff; border: 1.5px solid #f5c842; color: #6b5000; border-radius: 20px; padding: 3px 10px; font-size: .72rem; font-weight: 700; }
+.rs__heldnote { font-size: .78rem; color: #9a9aaa; }
+
+.rs__days { display: flex; gap: 0; margin-bottom: 14px; overflow-x: auto; overflow-y: hidden; padding: 2px 2px 8px; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: #d8c8b4 transparent; -webkit-overflow-scrolling: touch; }
+.rs__week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; flex: 0 0 100%; width: 100%; min-width: 100%; box-sizing: border-box; scroll-snap-align: start; }
+.rs__day { position: relative; background: #fff; border: 1.5px solid #e8d8c4; border-radius: 10px; padding: 7px 4px; width: 100%; min-width: 0; text-align: center; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.rs__day span:first-of-type { font-size: .65rem; font-weight: 600; color: #7a7a8c; text-transform: uppercase; }
+.rs__day span:last-of-type { font-size: .95rem; font-weight: 700; color: #1c2456; }
+.rs__day.on { background: #f5c842; border-color: #f5c842; }
+.rs__day:disabled { opacity: .45; cursor: not-allowed; }
+.rs__scheduleDot { position: absolute; top: 4px; right: 4px; width: 7px; height: 7px; border: 1px solid #fff; border-radius: 50%; background: #f5c842; box-shadow: 0 0 0 1px #c28f00; }
+
+.rs__slots { display: flex; flex-direction: column; gap: 8px; }
+.rs__slot { display: flex; align-items: center; gap: 12px; border: 1.5px solid #e8d8c4; border-radius: 10px; padding: 12px 16px; cursor: pointer; }
+.rs__slot.on { background: #fffbe6; border-color: #f5c842; }
+.rs__radio { width: 18px; height: 18px; border-radius: 50%; border: 2px solid #d8c8b4; flex: none; display: grid; place-items: center; }
+.rs__radio.on { background: #f5c842; border-color: #f5c842; }
+.rs__radio.on::after { content: ''; width: 8px; height: 8px; border-radius: 50%; background: #1c2456; }
+.rs__slotdate { font-size: .82rem; font-weight: 600; color: #1c2456; }
+.rs__slottime { font-size: .78rem; color: #7a7a8c; }
+
+.rs__reason { width: 100%; box-sizing: border-box; border: 1.5px solid #e8d8c4; border-radius: 8px; padding: 10px 14px; font-size: .88rem; color: #1c2456; resize: vertical; font-family: inherit; background: #f0f2f8; }
+.rs__reason:focus { outline: none; border-color: #f5c842; }
+
+.rs__nav { display: flex; justify-content: space-between; margin-top: 8px; }
+.rs__navbtn { background: #f5c842; border: none; border-radius: 8px; width: 44px; height: 44px; font-size: 1.2rem; font-weight: 700; color: #1c2456; cursor: pointer; }
+.rs__navbtn:hover:not(:disabled) { background: #e0b430; }
+.rs__navbtn:disabled { opacity: .4; cursor: not-allowed; }
+.rs__navbtn--text { width: auto; min-width: 44px; padding: 0 16px; font-size: .82rem; }
