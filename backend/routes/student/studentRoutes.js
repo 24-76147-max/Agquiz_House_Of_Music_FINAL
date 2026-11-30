@@ -1,1 +1,0 @@
-router.get('/dashboard', dashboardController.get);
