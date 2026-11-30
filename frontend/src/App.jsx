@@ -12,6 +12,7 @@ export default function App() {
       <Route path="/login" element={<AuthPage />} />
       <Route path="/signup" element={<AuthPage />} />
       <Route path="/forgot-password" element={<ForgotPassword />} />
+      <Route path="dashboard" element={<StudentDashboard />} />
     </Routes>
   );
 }
