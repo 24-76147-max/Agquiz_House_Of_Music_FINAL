@@ -1,0 +1,51 @@
+.cn__wrap { position: relative; display: flex; align-items: center; }
+.cn__bell {
+  position: relative; width: 38px; height: 38px; border-radius: 10px;
+  border: 1.5px solid #dfe3ef; background: #fff;
+  display: grid; place-items: center; cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.cn__bell:hover { background: #fffbe6; border-color: #f0b429; }
+.cn__dot {
+  position: absolute; top: 7px; right: 7px; width: 9px; height: 9px;
+  border-radius: 50%; background: #e5484d; border: 2px solid #fff;
+}
+.cn__panel {
+  position: absolute; top: calc(100% + 10px); right: 0;
+  width: min(320px, calc(100vw - 32px)); max-width: calc(100vw - 32px);
+  max-height: min(420px, calc(100vh - 110px)); box-sizing: border-box;
+  overflow-x: hidden; overflow-y: auto;
+  background: #fff; border: 1px solid #dfe3ef; border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(28,36,86,.12); z-index: 200;
+}
+.cn__panelhead {
+  position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 18px 12px; border-bottom: 1px solid #eef0f6;
+  background: #fff; font-size: .9rem; font-weight: 700; color: #1c2456;
+}
+.cn__panelcount { background: #e5484d; color: #fff; border-radius: 20px; padding: 2px 8px; font-size: .72rem; font-weight: 700; }
+.cn__loading { padding: 18px; color: #9a9aaa; font-size: .85rem; text-align: center; }
+.cn__item {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 12px 18px; border-bottom: 1px solid #f0f2f8;
+}
+.cn__item:last-child { border-bottom: none; }
+.cn__itemicon { width: 28px; height: 28px; border-radius: 8px; flex: none; display: grid; place-items: center; }
+.cn__item--schedule .cn__itemicon { background: #fff7e2; color: #a76e00; }
+.cn__item--empty .cn__itemicon { background: #f0fdf4; color: #14683a; }
+.cn__itemtext { font-size: .83rem; font-weight: 600; color: #1c2456; line-height: 1.4; }
+.cn__itemsub { font-size: .74rem; color: #858ca5; margin-top: 3px; }
+.cn__bandactions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 8px; }
+.cn__bandactions button {
+  border: 1px solid #dfe3ef; border-radius: 7px; background: #fff;
+  color: #1c2456; cursor: pointer; font: inherit; font-size: .72rem;
+  font-weight: 700; padding: 5px 10px;
+}
+.cn__bandactions button:first-of-type { background: #e8f4ec; border-color: #c9e2d0; color: #286440; }
+.cn__bandactions button:last-of-type { color: #a1262e; }
+.cn__bandactions button:disabled { cursor: wait; opacity: .6; }
+.cn__bandactions small { color: #a1262e; flex-basis: 100%; }
+
+@media (max-width: 480px) {
+  .cn__panel { width: min(320px, calc(100vw - 32px)); }
+}
