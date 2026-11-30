@@ -4,11 +4,13 @@ const authController = require('../../controllers/auth/authController');
 const {
   validateSignup,
   validateLogin,
+  validateProfile,
+  validateNewPassword,
   validatePasswordResetEmail,
   validatePasswordResetCode,
   validatePasswordReset
 } = require('../../middleware/validate');
-const { requireAuth } = require('../../middleware/auth');
+const { requireAuth, requireRole } = require('../../middleware/auth');
 
 router.post('/signup', validateSignup, authController.signup);
 router.post('/login', validateLogin, authController.login);
@@ -16,5 +18,6 @@ router.post('/forgot-password', validatePasswordResetEmail, authController.reque
 router.post('/verify-reset-code', validatePasswordResetCode, authController.verifyPasswordResetCode);
 router.post('/reset-password', validatePasswordReset, authController.resetPassword);
 router.get('/me', requireAuth, authController.me);
+router.patch('/profile', requireAuth, requireRole('student', 'parent'), validateProfile, authController.updateProfile);
 
 module.exports = router;

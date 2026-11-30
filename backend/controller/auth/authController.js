@@ -46,3 +46,10 @@ exports.me = async (req, res, next) => {
     res.json({ success: true, user });
   } catch (err) { next(err); }
 };
+
+exports.updateProfile = async (req, res, next) => {
+  try {
+    const user = await authService.updateProfileEmail(req.user.id, req.body.email);
+    res.json({ success: true, user });
+  } catch (err) { next(err); }
+};

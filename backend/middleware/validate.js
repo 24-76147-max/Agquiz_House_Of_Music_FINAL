@@ -49,3 +49,11 @@ exports.validatePasswordReset = (req, res, next) => {
   }
   next();
 };
+
+exports.validateProfile = (req, res, next) => {
+  const { email } = req.body || {};
+  if (!EMAIL.test(String(email || '').trim()) || String(email).length > 150) {
+    return bad(res, 'Please enter a valid email address.');
+  }
+  next();
+};

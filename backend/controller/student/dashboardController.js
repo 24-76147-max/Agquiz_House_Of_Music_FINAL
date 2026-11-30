@@ -1,0 +1,1 @@
+exports.get = wrap(async req => dashboardService.get(req.user.id));
